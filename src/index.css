@@ -1,0 +1,228 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-foodwill: #047857;
+  --color-on-foodwill: #FFFFFF;
+  --color-foodwill-container: #D1FAE5;
+  --color-on-foodwill-container: #064E3B;
+
+  --color-status-available: #15803D;
+  --color-on-status-available: #FFFFFF;
+  --color-status-available-bg: #DCFCE7;
+  --color-on-status-available-bg: #14532D;
+
+  --color-status-occupied: #B45309;
+  --color-on-status-occupied: #FFFFFF;
+  --color-status-occupied-bg: #FEF3C7;
+  --color-on-status-occupied-bg: #78350F;
+
+  --color-status-billed: #1D4ED8;
+  --color-on-status-billed: #FFFFFF;
+  --color-status-billed-bg: #DBEAFE;
+  --color-on-status-billed-bg: #1E3A8A;
+
+  --color-light-primary: #9B2F00;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #C2410C;
+  --color-light-on-primary-container: #FFECE7;
+  --color-light-secondary: #924A31;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FEA182;
+  --color-light-on-secondary-container: #78351E;
+  --color-light-tertiary: #0051AF;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #0069DE;
+  --color-light-on-tertiary-container: #ECF0FF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFF8F6;
+  --color-light-on-background: #261814;
+  --color-light-surface: #FFF8F6;
+  --color-light-surface-dim: #EED5CD;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF1ED;
+  --color-light-surface-container: #FFE9E3;
+  --color-light-surface-container-high: #FCE3DB;
+  --color-light-surface-container-highest: #F7DDD6;
+  --color-light-on-surface: #261814;
+  --color-light-surface-variant: #FFDBD0;
+  --color-light-on-surface-variant: #59413A;
+  --color-light-outline: #8D7168;
+  --color-light-outline-variant: #E1BFB5;
+  --color-light-inverse-surface: #3C2D28;
+  --color-light-inverse-on-surface: #FFEDE8;
+  --color-light-inverse-primary: #FFB59D;
+
+  --color-dark-primary: #FFB59D;
+  --color-dark-on-primary: #5D1800;
+  --color-dark-primary-container: #C2410C;
+  --color-dark-on-primary-container: #FFECE7;
+  --color-dark-secondary: #FFB59D;
+  --color-dark-on-secondary: #581E08;
+  --color-dark-secondary-container: #75331C;
+  --color-dark-on-secondary-container: #FA9E7F;
+  --color-dark-tertiary: #ADC6FF;
+  --color-dark-on-tertiary: #002E69;
+  --color-dark-tertiary-container: #0069DE;
+  --color-dark-on-tertiary-container: #ECF0FF;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #1D100C;
+  --color-dark-on-background: #F7DDD6;
+  --color-dark-surface: #1D100C;
+  --color-dark-surface-dim: #170B08;
+  --color-dark-surface-bright: #463631;
+  --color-dark-surface-container-lowest: #170B08;
+  --color-dark-surface-container-low: #261814;
+  --color-dark-surface-container: #2A1C18;
+  --color-dark-surface-container-high: #352722;
+  --color-dark-surface-container-highest: #41312C;
+  --color-dark-on-surface: #F7DDD6;
+  --color-dark-surface-variant: #59413A;
+  --color-dark-on-surface-variant: #E1BFB5;
+  --color-dark-outline: #A88A81;
+  --color-dark-outline-variant: #59413A;
+  --color-dark-inverse-surface: #F7DDD6;
+  --color-dark-inverse-on-surface: #3C2D28;
+  --color-dark-inverse-primary: #AC3400;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+
+  --font-display: "Red Hat Text", sans-serif;
+  --font-headline: "Red Hat Text", sans-serif;
+  --font-title: "Radio Canada Big", sans-serif;
+  --font-body: "Radio Canada Big", sans-serif;
+  --font-label: "Radio Canada Big", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 42px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 28px;
+  --text-display-lg-mobile--line-height: 34px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 30px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 24px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 15px;
+  --text-title-md--line-height: 20px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 15px;
+  --text-body-lg--line-height: 22px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 18px;
+  --text-mono-md--letter-spacing: 0px;
+  --text-mono-md--font-weight: 600;
+
+  --text-mono-sm: 11px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--letter-spacing: 0px;
+  --text-mono-sm--font-weight: 500;
+
+  --transition-duration-state-change: 90ms;
+  --transition-duration-surface-enter: 220ms;
+  --transition-duration-surface-exit: 150ms;
+}
+
+@layer base {
+  body {
+    @apply bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #thermal-receipt-print-area,
+  #thermal-receipt-print-area * {
+    visibility: visible;
+  }
+  #thermal-receipt-print-area {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 80mm;
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}

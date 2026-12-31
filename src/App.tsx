@@ -721,7 +721,7 @@ export default function App() {
       {/* Modals */}
       <ThermalReceiptModal bill={receiptPreview} onClose={() => setReceiptPreview(null)} />
       <MergeShiftModal
-        key={selectedTable.id + (mergeOpen ? '-open' : '-closed')}
+        key={`merge-${selectedTable.id}-${mergeOpen ? 'open' : 'closed'}`}
         open={mergeOpen}
         tables={state.tables}
         defaultFromId={selectedTable.id}
@@ -729,14 +729,14 @@ export default function App() {
         onMergeOrShift={handleMergeOrShift}
       />
       <CustomerModal
-        key={selectedTable.id + (customerOpen ? '-open' : '-closed')}
+        key={`customer-${selectedTable.id}-${customerOpen ? 'open' : 'closed'}`}
         open={customerOpen}
         table={selectedTable}
         onClose={() => setCustomerOpen(false)}
         onSave={handleSaveCustomerDetails}
       />
       <ItemNoteModal
-        key={editingItem?.id ?? 'none'}
+        key={`item-note-${editingItem?.id ?? 'none'}`}
         item={editingItem}
         onClose={() => setEditingItem(null)}
         onSave={handleSaveItemNote}
